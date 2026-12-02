@@ -1,6 +1,11 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Aditya%20Prakash%20Chaudhary&fontSize=46&fontAlignY=36&desc=Building%20the%20Future%20with%20AI%20%26%20Code&descAlignY=58&descAlign=50&animation=twinkling" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=header&text=Welcome%20to%20my%20Profile!&fontSize=40&fontAlignY=36&desc=Building%20the%20Future%20with%20AI%20%26%20Code&descAlignY=60&descAlign=50&animation=twinkling" width="100%"/>
+</p>
+
+<!-- 🧊 3D animated hero (self-hosted, always loads) -->
+<p align="center">
+  <img src="./assets/hero-3d.svg" alt="Aditya Prakash Chaudhary - 3D animated banner" width="100%"/>
 </p>
 
 <h1 align="center">
@@ -26,11 +31,12 @@
 <p align="center">
   <a href="#-about-me">About</a> •
   <a href="#️-tech-stack--expertise">Tech Stack</a> •
+  <a href="#-my-3d-contribution-world">3D World</a> •
   <a href="#-github-statistics">Stats</a> •
   <a href="#-connect-with-me">Connect</a>
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <!-- ═══════════════ ABOUT ═══════════════ -->
 ## 🚀 About Me
@@ -48,7 +54,7 @@
 
 <br clear="right"/>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <!-- ═══════════════ TECH STACK ═══════════════ -->
 ## 🛠️ Tech Stack & Expertise
@@ -89,51 +95,49 @@
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<!-- ═══════════════ 3D WORLD ═══════════════ -->
+## 🧊 My 3D Contribution World
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="./assets/snake.svg" alt="Contribution snake" width="100%"/>
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <!-- ═══════════════ LANGUAGES ═══════════════ -->
 ## 📊 Most Used Languages
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=adityaachaudhary&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00d9ff&text_color=ffffff&langs_count=8" width="50%" />
+  <img src="./profile-summary-card-output/radical/1-repos-per-language.svg" width="48%" alt="Repos per language"/>
+  <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="48%" alt="Most commit language"/>
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <!-- ═══════════════ GITHUB STATS ═══════════════ -->
 ## 📈 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityaachaudhary&custom_title=Contribution%20Graph&bg_color=0D1117&color=00d9ff&line=00d9ff&point=ffffff&area_color=0D1117&title_color=00d9ff&area=true&hide_border=true" width="100%"/>
-</p>
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adityaachaudhary&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00d9ff&icon_color=00d9ff&text_color=ffffff&count_private=true&include_all_commits=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityaachaudhary&theme=radical&hide_border=true&background=0D1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" width="48%" />
+  <img src="./profile-summary-card-output/radical/0-profile-details.svg" width="48%" alt="Profile details"/>
+  <img src="./profile-summary-card-output/radical/3-stats.svg" width="48%" alt="GitHub stats"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityaachaudhary&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00d9ff&text_color=ffffff&langs_count=8" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=adityaachaudhary&theme=radical&utcOffset=5.5" width="48%" />
+  <img src="./profile-summary-card-output/radical/4-productive-time.svg" width="48%" alt="Productive time"/>
+  <img src="https://streak-stats.demolab.com/?user=adityaachaudhary&theme=radical&hide_border=true&background=0D1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" width="48%" alt="Streak stats"/>
 </div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=adityaachaudhary&theme=radical&no-frame=true&no-bg=true&margin-w=12&column=7" alt="Trophies" />
-</div>
-
-<!--
-  OPTIONAL: Contribution snake 🐍
-  1. Add the GitHub Action from github.com/Platane/snk to your profile repo
-  2. Uncomment the block below
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/adityaachaudhary/adityaachaudhary/output/github-snake-dark.svg" alt="snake" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityaachaudhary&custom_title=Contribution%20Graph&bg_color=0D1117&color=00d9ff&line=00d9ff&point=ffffff&area_color=0D1117&title_color=00d9ff&area=true&hide_border=true" width="100%" alt="Contribution graph"/>
 </p>
--->
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <!-- ═══════════════ CONNECT ═══════════════ -->
 ## 🌐 Connect With Me
