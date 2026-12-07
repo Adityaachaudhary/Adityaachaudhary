@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-labelledby="t d">
+  <title id="t">Aditya Prakash Chaudhary — Full-Stack AI Developer</title>
+  <desc id="d">Animated 3D stack of three layers labelled Frontend, Backend and AI / LLM, with data flowing through them.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#0B1A2A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.69" cy="0.55" r="0.45">
+      <stop offset="0" stop-color="#00D9FF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#00D9FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1F2A37" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="topFe" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00D9FF" stop-opacity="0.55"/><stop offset="1" stop-color="#00D9FF" stop-opacity="0.15"/></linearGradient>
+    <linearGradient id="topBe" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C8DFF" stop-opacity="0.55"/><stop offset="1" stop-color="#4C8DFF" stop-opacity="0.15"/></linearGradient>
+    <linearGradient id="topAi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A371F7" stop-opacity="0.6"/><stop offset="1" stop-color="#A371F7" stop-opacity="0.15"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00D9FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00D9FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#A371F7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="340" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    .float { animation: float 5s ease-in-out infinite; }
+    .f2 { animation-delay: -1.6s; }
+    .f3 { animation-delay: -3.2s; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+
+    .packet { animation: drop 3.6s linear infinite; opacity: 0; }
+    .p2 { animation-delay: -1.2s; }
+    .p3 { animation-delay: -2.4s; }
+    @keyframes drop {
+      0% { transform: translateY(0); opacity: 0; }
+      12% { opacity: 1; }
+      88% { opacity: 1; }
+      100% { transform: translateY(230px); opacity: 0; }
+    }
+
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { stroke-opacity: 0.9; } 50% { stroke-opacity: 0.35; } }
+
+    .twinkle { animation: twinkle 3s ease-in-out infinite; }
+    .tw2 { animation-delay: -1s; } .tw3 { animation-delay: -2s; }
+    @keyframes twinkle { 0%,100% { opacity: 0.15; } 50% { opacity: 0.8; } }
+
+    .cursor { animation: blink 1s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .name { font: 700 40px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #FFFFFF; }
+    .role { font: 600 22px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #00D9FF; letter-spacing: 0.5px; }
+    .sub  { font: 400 15px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #9DA7B3; }
+    .mono { font: 500 14px 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; fill: #C9D1D9; }
+    .label { font: 700 12px 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 2px; }
+    .tag { font: 400 11px 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; fill: #8B949E; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .float, .packet, .pulse, .twinkle, .cursor { animation: none; }
+      .packet { opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="340" fill="url(#bg)"/>
+    <rect width="1000" height="340" fill="url(#grid)" opacity="0.55"/>
+    <rect width="1000" height="340" fill="url(#glow)"/>
+
+    <!-- background specks -->
+    <g fill="#00D9FF">
+      <circle class="twinkle" cx="560" cy="40" r="1.6"/>
+      <circle class="twinkle tw2" cx="935" cy="70" r="1.4"/>
+      <circle class="twinkle tw3" cx="600" cy="300" r="1.5"/>
+      <circle class="twinkle tw2" cx="970" cy="250" r="1.6"/>
+      <circle class="twinkle" cx="520" cy="190" r="1.2"/>
+      <circle class="twinkle tw3" cx="900" cy="20" r="1.2"/>
+    </g>
+
+    <!-- ── text block ── -->
+    <text class="name" x="56" y="128">Aditya Prakash Chaudhary</text>
+    <text class="role" x="56" y="166">Full-Stack AI Developer</text>
+    <text class="sub" x="56" y="200">I build products end to end: APIs, data,</text>
+    <text class="sub" x="56" y="222">AI pipelines and the interface people use.</text>
+    <text class="mono" x="56" y="268"><tspan fill="#00D9FF">&gt;</tspan> backend · frontend · llm pipelines<tspan class="cursor" fill="#00D9FF"> ▍</tspan></text>
+
+    <!-- ── 3D stack (cx = 735) ── drawn bottom to top -->
+    <!-- data beam behind the layers -->
+    <rect x="693" y="40" width="4" height="270" fill="url(#beam)"/>
+
+    <!-- AI / LLM (bottom) -->
+    <g class="float f3">
+      <g transform="translate(695 244)">
+        <polygon points="-120,0 0,60 0,82 -120,22" fill="#3B2466"/>
+        <polygon points="0,60 120,0 120,22 0,82" fill="#2A1A4A"/>
+        <polygon points="0,-60 120,0 0,60 -120,0" fill="url(#topAi)" stroke="#A371F7" stroke-width="1.5" class="pulse"/>
+        <g fill="none" stroke="#A371F7" stroke-opacity="0.7" stroke-width="1">
+          <path d="M-50 0 L0 -25 L50 0 L0 25 Z"/>
+          <path d="M-50 0 L50 0 M0 -25 L0 25"/>
+        </g>
+        <g fill="#E2D3FF"><circle cx="-50" cy="0" r="3"/><circle cx="50" cy="0" r="3"/><circle cx="0" cy="-25" r="3"/><circle cx="0" cy="25" r="3"/><circle cx="0" cy="0" r="4"/></g>
+      </g>
+    </g>
+
+    <!-- BACKEND (middle) -->
+    <g class="float f2">
+      <g transform="translate(695 160)">
+        <polygon points="-120,0 0,60 0,82 -120,22" fill="#1C3566"/>
+        <polygon points="0,60 120,0 120,22 0,82" fill="#13264A"/>
+        <polygon points="0,-60 120,0 0,60 -120,0" fill="url(#topBe)" stroke="#4C8DFF" stroke-width="1.5" class="pulse"/>
+        <g fill="none" stroke="#4C8DFF" stroke-opacity="0.75" stroke-width="1.2">
+          <ellipse cx="0" cy="-10" rx="34" ry="12"/>
+          <path d="M-34 -10 V12 A34 12 0 0 0 34 12 V-10"/>
+          <path d="M-34 1 A34 12 0 0 0 34 1"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- FRONTEND (top) -->
+    <g class="float">
+      <g transform="translate(695 76)">
+        <polygon points="-120,0 0,60 0,82 -120,22" fill="#0B4A5A"/>
+        <polygon points="0,60 120,0 120,22 0,82" fill="#08343F"/>
+        <polygon points="0,-60 120,0 0,60 -120,0" fill="url(#topFe)" stroke="#00D9FF" stroke-width="1.5" class="pulse"/>
+        <g fill="none" stroke="#00D9FF" stroke-opacity="0.8" stroke-width="1.2">
+          <polygon points="0,-36 64,-4 0,28 -64,-4"/>
+          <path d="M-46 -13 L18 -45"/>
+        </g>
+        <g fill="#00D9FF" fill-opacity="0.7">
+          <polygon points="-14,4 14,18 26,12 -2,-2"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- data packets travelling down through the stack -->
+    <g fill="#FFFFFF">
+      <circle class="packet" cx="695" cy="50" r="3.5"/>
+      <circle class="packet p2" cx="695" cy="50" r="3.5"/>
+      <circle class="packet p3" cx="695" cy="50" r="3.5"/>
+    </g>
+
+    <!-- labels -->
+    <g>
+      <path d="M823 76 H853" stroke="#00D9FF" stroke-width="1.2"/>
+      <text class="label" x="862" y="72" fill="#00D9FF">FRONTEND</text>
+      <text class="tag" x="862" y="88">React · Next.js</text>
+
+      <path d="M823 160 H853" stroke="#4C8DFF" stroke-width="1.2"/>
+      <text class="label" x="862" y="156" fill="#4C8DFF">BACKEND</text>
+      <text class="tag" x="862" y="172">APIs · Postgres</text>
+
+      <path d="M823 244 H853" stroke="#A371F7" stroke-width="1.2"/>
+      <text class="label" x="862" y="240" fill="#A371F7">AI · LLM</text>
+      <text class="tag" x="862" y="256">RAG · Agents</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="998.5" height="338.5" rx="18" fill="none" stroke="#30363D" stroke-width="1.5"/>
+</svg>

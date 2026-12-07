@@ -1,6 +1,6 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00D9FF&height=170&section=header&text=Aditya%20Prakash%20Chaudhary&fontSize=40&fontColor=FFFFFF&fontAlignY=36&desc=Full-Stack%20AI%20Developer%20%E2%80%A2%20Backend%20%C2%B7%20Frontend%20%C2%B7%20LLM%20Pipelines&descSize=17&descAlignY=58" width="100%" alt="Aditya Prakash Chaudhary — Full-Stack AI Developer"/>
+  <img src="./assets/hero.svg" width="100%" alt="Aditya Prakash Chaudhary — Full-Stack AI Developer"/>
 </p>
 
 <p align="center">
@@ -18,7 +18,29 @@
 
 ## 👋 About me
 
-I'm a **full-stack AI developer**. I build the whole product end to end: the database and APIs, the background jobs that keep running when things go wrong, the AI pipelines in the middle, and the interface people actually use. I care about the unglamorous parts that make AI features dependable in production: retries, idempotency, clear failure states, safe logging and tests.
+<img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Developer working at a desk"/>
+
+I'm a **full-stack AI developer**. I build the whole product end to end: the database and APIs, the background jobs that keep running when things go wrong, the AI pipelines in the middle, and the interface people actually use.
+
+I care about the unglamorous parts that make AI features dependable in production: retries, idempotency, clear failure states, safe logging and tests.
+
+- 🎓 **B.Tech in Computer Science & Engineering**
+- 📍 Noida, India
+- 🤝 Open to **full-stack and AI engineering roles**, and freelance work
+- ⚡ Ask me about **RAG pipelines, LLM reliability or background job design**
+
+<br clear="right"/>
+
+```ts
+const aditya = {
+  role: "Full-Stack AI Developer",
+  backend: ["FastAPI", "Node / Express", "Hono", "Postgres", "Supabase", "MongoDB"],
+  ai: ["LLM integration", "RAG pipelines", "LangChain / LangGraph", "agents", "OCR & vision"],
+  frontend: ["React", "Next.js", "TypeScript", "Three.js"],
+  currentlyExploring: ["voice agents", "reliable LLM runtimes"],
+  motto: "Ship it, then make it unbreakable.",
+};
+```
 
 | | What I work on |
 |---|---|
@@ -26,10 +48,24 @@ I'm a **full-stack AI developer**. I build the whole product end to end: the dat
 | 🧠 **AI & LLMs** | Integrating LLMs (Groq, OpenAI, Gemini, local models via Ollama) · RAG pipelines with embeddings and vector search · agent workflows with LangChain/LangGraph · structured output validation · OCR and computer vision · voice agents |
 | 🎨 **Frontend** | React, Next.js and TypeScript · TanStack Query and Zustand · Tailwind · Three.js and AR · Chrome extensions |
 
-- 💼 Previously **Junior Developer at Config Cloud** (Jun 2025 – Apr 2026)
-- 🎮 Previously **Web Developer Intern at Jabsz Gaming Studios** (Nov 2024 – Apr 2025)
-- 🎓 **B.Tech, Computer Science & Engineering**, GLA University, Mathura (2021–2025)
-- 🤝 Open to **full-stack and AI engineering roles**, and freelance work
+---
+
+## 🧩 How I build AI features
+
+```mermaid
+flowchart LR
+    U([User]) --> FE[React / Next.js UI]
+    FE --> API[API layer<br/>FastAPI · Node · Hono]
+    API --> GATE{Validation &<br/>policy gate}
+    GATE --> RAG[Retrieval<br/>embeddings · vector search]
+    RAG --> LLM[LLM<br/>Groq · OpenAI · Ollama]
+    LLM --> CHECK{Structured output<br/>check}
+    CHECK -->|valid| DB[(Postgres / Supabase)]
+    CHECK -->|retry or flag| API
+    API -. long jobs .-> Q[[Job queue & workers]]
+    Q --> DB
+    DB --> FE
+```
 
 ---
 
@@ -41,12 +77,21 @@ I'm a **full-stack AI developer**. I build the whole product end to end: the dat
 | **[OpsDesk](https://github.com/Adityaachaudhary/Ops-Desk)** | Backend · AI | Operations platform for warehousing & logistics: parcel-scanner OCR and computer vision, PF/ESIC payroll compliance checks and daily P&L alerts, each flagging what it is unsure about. SQLite-backed job queue with workers that survive restarts. | Python · FastAPI · SQLite · OpenCV · RapidOCR |
 | **[Reliable AI Runtime](https://github.com/Adityaachaudhary/Reliable-AI--Runtime)** | Backend · AI | Runtime for streamed LLM conversations: a policy gate before the model, cancellation, timeouts, provider failure and crash recovery, always ending in exactly one terminal state, with secret-safe logging. | TypeScript · Node · SQLite · Vitest |
 | **[RAG Local AI Toolkit](https://github.com/Adityaachaudhary/RAG-LocalLLM)** | AI · Full-stack | Local-first PDF chat built on a RAG pipeline (chunking, embeddings, ChromaDB vector search, streamed answers from Llama 3.2 via Ollama), plus an AI data-analytics tool. | FastAPI · ChromaDB · Ollama · React |
+
+<details>
+<summary><b>👉 Click to see 6 more projects</b></summary>
+<br/>
+
+| Project | Area | What it does | Built with |
+|---|---|---|---|
 | **[Hireproof](https://github.com/Adityaachaudhary/Hireproof)** | Full-stack · AI | Turns a job description and company URL into an editable interview-prep kit: scraping and retrieval, then LLM generation of a company brief, question bank, flashcards and study schedule. Includes a batch CLI. | Next.js · Supabase · Groq · Cheerio |
 | **[Durable Reminders](https://github.com/Adityaachaudhary/Durable-Reminder)** | Backend | Reminder service that survives restarts, respects time zones and DST, retries delivery and never notifies twice. REST API, CLI and 86 deterministic tests. | TypeScript · Hono · SQLite · Temporal |
 | **[Workday Autofill](https://github.com/Adityaachaudhary/workday-automation)** | AI · Automation | Chrome extension that parses a resume with an LLM, maps its fields onto a live Workday application and fills it step by step, with a mandatory human review before submit. | TypeScript · Chrome MV3 · OpenAI / Groq |
 | **[Habitly](https://github.com/Adityaachaudhary/Habitly)** | Full-stack · AI | Habit tracker with streaks, 30-day analytics, a social leaderboard and AI coaching. | React · Supabase · Groq · Recharts |
 | **[FreeScribe](https://github.com/Adityaachaudhary/scribeFree)** | AI · Frontend | Transcription and translation that runs ML models entirely in the browser using web workers. | React · Web Workers · Transformers.js |
 | **[3D Configurator](https://github.com/Adityaachaudhary/3D-configurator)** | Frontend · 3D/AR | Furniture configurator for GLB models: swap fabrics and materials, measure, and place the product in your room with AR. | React · Three.js · TypeScript |
+
+</details>
 
 <p align="right"><a href="https://github.com/Adityaachaudhary?tab=repositories">See all repositories →</a></p>
 
