@@ -109,6 +109,10 @@ I care about the unglamorous parts that make AI features dependable in productio
 ## 📈 GitHub activity
 
 <p align="center">
+  <img src="./assets/languages.svg" width="100%" alt="Languages across my repositories"/>
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=Adityaachaudhary&theme=radical&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" width="70%" alt="GitHub streak"/>
 </p>
 
