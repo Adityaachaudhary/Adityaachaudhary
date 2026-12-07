@@ -26,6 +26,7 @@ I'm a **full-stack AI developer**. I build the whole product end to end: the dat
 | 🧠 **AI & LLMs** | Integrating LLMs (Groq, OpenAI, Gemini, local models via Ollama) · RAG pipelines with embeddings and vector search · agent workflows with LangChain/LangGraph · structured output validation · OCR and computer vision · voice agents |
 | 🎨 **Frontend** | React, Next.js and TypeScript · TanStack Query and Zustand · Tailwind · Three.js and AR · Chrome extensions |
 
+- 💼 Previously **Junior Developer at Config Cloud** (Jun 2025 – Apr 2026)
 - 🎮 Previously **Web Developer Intern at Jabsz Gaming Studios** (Nov 2024 – Apr 2025)
 - 🎓 **B.Tech, Computer Science & Engineering**, GLA University, Mathura (2021–2025)
 - 🤝 Open to **full-stack and AI engineering roles**, and freelance work
@@ -106,7 +107,7 @@ I'm a **full-stack AI developer**. I build the whole product end to end: the dat
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adityaachaudhary&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&area_color=00D9FF&title_color=00D9FF&hide_border=true&custom_title=Contributions%20over%20the%20last%2030%20days" width="100%" alt="Contribution graph"/>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
 </p>
 
 <p align="center">
